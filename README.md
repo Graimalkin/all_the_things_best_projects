@@ -10,6 +10,7 @@ These are things running in my own house, on Home Assistant and ESPHome.
 |---|---|---|
 | [Halloween yard speakers](halloween-yard-speakers/) | ESP32 + NS4168 I2S amp as a Home Assistant media player, about $20 a zone, with a printable jack-o'-lantern case | [How I Built Cheap ESP32 Yard Speakers for Halloween Sound Effects](https://www.allthethings.best/how-i-built-cheap-esp32-yard-speakers-for-halloween-sound-effects/) |
 | [Reolink doorbell package alert](reolink-doorbell-package-alert/) | Home Assistant automation that sends your phone a snapshot when a Reolink doorbell detects a package | Coming soon |
+| [Pi Zero 2 W voice satellite](pi-zero-voice-satellite/) | Raspberry Pi Zero 2 W + reSpeaker 2-Mics HAT running Linux Voice Assistant in Docker, with the driver, audio and Wi-Fi fixes that keep it running | Coming soon |
 
 ## How each folder is laid out
 
